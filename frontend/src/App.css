@@ -1,0 +1,389 @@
+﻿.app-shell {
+  min-height: 100vh;
+  background: #eef2ff;
+  color: #111827;
+  font-family: Inter, system-ui, Arial, sans-serif;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.25rem 1.5rem;
+  background: #3b82f6;
+  color: white;
+  flex-wrap: wrap;
+}
+
+.topbar h1 {
+  margin: 0;
+  font-size: 1.4rem;
+}
+
+.topbar p {
+  margin: 0.35rem 0 0;
+  font-size: 0.95rem;
+  opacity: 0.92;
+}
+
+.topbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.tabbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  padding: 1rem 1.5rem;
+  background: #eef2ff;
+}
+
+.tab {
+  border: 1px solid transparent;
+  background: white;
+  color: #1f2937;
+  padding: 0.75rem 1rem;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.tab.active {
+  background: #2563eb;
+  color: white;
+  border-color: #1d4ed8;
+}
+
+.content-panel {
+  padding: 1.5rem;
+}
+
+.page-section {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.section-header h2 {
+  margin: 0 0 0.5rem;
+}
+
+.section-header p {
+  margin: 0;
+  color: #4b5563;
+}
+
+.grid-two {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: minmax(280px, 420px) minmax(320px, 1fr);
+}
+
+.card {
+  background: white;
+  border-radius: 18px;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+  padding: 1.35rem;
+}
+
+.card h3 {
+  margin-top: 0;
+}
+
+.form-grid {
+  display: grid;
+  gap: 1rem;
+}
+
+.form-grid label {
+  display: grid;
+  gap: 0.4rem;
+  font-size: 0.94rem;
+  color: #111827;
+}
+
+.form-grid input,
+.table-toolbar input {
+  width: 100%;
+  border: 1px solid #d1d5db;
+  border-radius: 12px;
+  padding: 0.85rem 0.95rem;
+  font-size: 0.95rem;
+  background: #f9fafb;
+}
+
+.form-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+.full-width {
+  grid-column: 1 / -1;
+}
+
+.primary-button,
+.secondary-button,
+.small-button {
+  border: none;
+  border-radius: 999px;
+  padding: 0.85rem 1rem;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.primary-button {
+  background: #2563eb;
+  color: white;
+}
+
+.secondary-button {
+  background: #e5e7eb;
+  color: #1f2937;
+}
+
+.primary-button:hover,
+.secondary-button:hover,
+.small-button:hover {
+  transform: translateY(-1px);
+}
+
+.small-button {
+  padding: 0.5rem 0.75rem;
+  font-size: 0.85rem;
+  background: #f3f4f6;
+  color: #111827;
+}
+
+.small-button.danger {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.table-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.table-scroll {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 780px;
+}
+
+thead th {
+  text-align: left;
+  padding: 0.95rem 0.9rem;
+  border-bottom: 2px solid #e5e7eb;
+  background: #f8fafc;
+  color: #111827;
+}
+
+tbody td {
+  padding: 0.95rem 0.9rem;
+  border-bottom: 1px solid #e5e7eb;
+  vertical-align: top;
+}
+
+tbody tr:hover {
+  background: #f8fafc;
+}
+
+.actions-cell {
+  display: flex;
+  gap: 0.45rem;
+  flex-wrap: wrap;
+}
+
+.small-text {
+  margin-top: 0.35rem;
+  color: #6b7280;
+  font-size: 0.82rem;
+}
+
+.message {
+  padding: 0.95rem 1rem;
+  border-radius: 14px;
+  background: #f8fafc;
+  color: #1f2937;
+  margin-bottom: 1rem;
+  border: 1px solid #dbeafe;
+}
+
+.login-screen {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 1.5rem;
+  background: linear-gradient(180deg, #eef2ff 0%, #ffffff 100%);
+}
+
+.login-panel {
+  width: min(540px, 100%);
+  background: white;
+  padding: 2rem;
+  border-radius: 24px;
+  box-shadow: 0 24px 65px rgba(15, 23, 42, 0.08);
+}
+
+.login-panel h1 {
+  margin-top: 0;
+}
+
+.auth-switch {
+  display: flex;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+.auth-switch .tab {
+  flex: 1;
+  text-align: center;
+  border-radius: 999px;
+  border: 1px solid #d1d5db;
+  background: #f9fafb;
+  padding: 0.85rem 0.95rem;
+}
+
+.auth-switch .tab.active {
+  background: #2563eb;
+}
+
+.layout {
+  display: flex;
+  min-height: 100vh;
+}
+
+.sidebar {
+  width: 240px;
+  background: white;
+  border-right: 1px solid #e5e7eb;
+  padding: 1.5rem;
+}
+
+.sidebar-brand {
+  margin-bottom: 1.5rem;
+}
+
+.sidebar-brand h2 {
+  margin: 0;
+  font-size: 1.2rem;
+}
+
+.sidebar-brand p {
+  margin: 0.35rem 0 0;
+  color: #6b7280;
+  font-size: 0.92rem;
+}
+
+.sidebar-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.sidebar-link {
+  display: block;
+  padding: 0.85rem 1rem;
+  border-radius: 14px;
+  color: #1f2937;
+  background: #f8fafc;
+  border: 1px solid transparent;
+  transition: all 0.2s ease;
+}
+
+.sidebar-link.active {
+  background: #2563eb;
+  color: white;
+  border-color: #1d4ed8;
+}
+
+.dashboard-grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  margin-top: 1rem;
+}
+
+.overview-card {
+  background: white;
+  border-radius: 18px;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+  padding: 1.35rem;
+}
+
+.overview-card h3 {
+  margin: 0 0 0.75rem;
+}
+
+.overview-card p {
+  margin: 0;
+  font-size: 2.1rem;
+  font-weight: 700;
+  color: #111827;
+}
+
+.login-form {
+  display: grid;
+  gap: 1rem;
+  margin-top: 1.25rem;
+}
+
+.login-form input,
+.auth-input {
+  width: 100%;
+  border: 1px solid #cbd5e1;
+  border-radius: 14px;
+  padding: 0.95rem 1rem;
+  background: #f8fafc;
+  box-shadow: inset 0 1px 2px rgba(15, 23, 42, 0.04);
+}
+
+.login-note {
+  margin-top: 1rem;
+  color: #4b5563;
+}
+
+@media (max-width: 900px) {
+  .grid-two {
+    grid-template-columns: 1fr;
+  }
+
+  .topbar,
+  .tabbar,
+  .content-panel {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+  table {
+    min-width: 100%;
+  }
+}
+
+@media (max-width: 640px) {
+  .topbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .tabbar {
+    padding: 1rem;
+  }
+
+  .form-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
